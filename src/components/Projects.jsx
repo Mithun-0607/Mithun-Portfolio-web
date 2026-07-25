@@ -39,12 +39,12 @@ function Projects({ projects = [], loading }) {
             </div>
           </div>
 
-          <a
-            href="/admin"
+          <Link
+            to="/admin"
             className="inline-flex items-center justify-center rounded-full bg-cyan-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400"
           >
             Add Project
-          </a>
+          </Link>
         </div>
 
         <div className="grid gap-4 xl:grid-cols-[1fr_240px]">

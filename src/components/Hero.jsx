@@ -1,12 +1,13 @@
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { FiMail } from 'react-icons/fi';
+import heraImage from '../assets/hera.png';
 
 function Hero({ profile }) {
   const name = profile?.name || 'MITHUN BALAJI';
   const role = profile?.role || 'Computer Science Engineering Student | Full-Stack Developer | Cloud Computing Enthusiast';
   const about = profile?.about || 'I am a passionate Computer Science Engineering student focused on Full-Stack Web Development, Cloud Computing, and Artificial Intelligence. I enjoy building modern, scalable, and user-friendly applications while continuously improving my technical skills through real-world projects, internships, and hackathons.';
-  const profileImage = profile?.profileImage || '/profile.png';
+  const profileImage = profile?.profileImage || heraImage;
   const githubLink = profile?.github || 'https://github.com/Mithun-0607';
   const linkedinLink = profile?.linkedin || 'https://www.linkedin.com/in/mithun-balaji-b60b4a327';
   const emailLink = `mailto:${profile?.email || 'mithun.balaji1707@gmail.com'}`;

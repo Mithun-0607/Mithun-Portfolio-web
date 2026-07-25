@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { FiMail } from 'react-icons/fi';
-import heraImage from '../assets/hera.png';
+import heraImage from '../assets/hera.webp';
 
 function Hero({ profile }) {
   const name = profile?.name || 'MITHUN BALAJI';
